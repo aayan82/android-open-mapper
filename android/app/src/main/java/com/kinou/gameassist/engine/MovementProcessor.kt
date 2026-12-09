@@ -133,7 +133,7 @@ class MovementProcessor(
             ditherPhase = 0f
             val normalizedMag = ((mag - innerDeadzone) / (outerDeadzone - innerDeadzone)).coerceIn(0f, 1f)
             val dirX = effectiveLx / mag
-            val dirY = -(effectiveLy / mag)
+            val dir-Y = effectiveLy / mag
 
             // Sprint acceleration factor
             val sprintFactor = if (mag >= cfg.sprintThreshold) 1.25f else 1.0f
